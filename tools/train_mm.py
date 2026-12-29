@@ -239,9 +239,6 @@ def main(cfg, save_dir):
                                 }, cur_best_ckp)
                     logger.info(print_iou(epoch, ious, miou, acc, macc, class_names))
                 logger.info(f"Current epoch:{epoch} mIoU: {miou} Best mIoU: {best_mIoU}")
-                
-                if best_mIoU > 51:
-                    return
 
     if (train_cfg['DDP'] and torch.distributed.get_rank() == 0) or (not train_cfg['DDP']):
         writer.close()
