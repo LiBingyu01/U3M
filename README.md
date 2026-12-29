@@ -3,6 +3,13 @@
 ## U3M: Unbiased Multiscale Modal Fusion Model for Multimodal Semantic Segmentation
 
 
+
+</div>
+
+</div>
+
+
+
 ## 📢 Errata & Clarification
 
 We would like to clarify several transcription typos in **Table IV** (Per-class IoU on the FMB dataset) of our earlier arXiv manuscript (`arXiv:2405.15365`), where a few cited baseline entries did not match the original FMB benchmark paper (Liu et al., *ICCV 2023*, Table 2):
@@ -13,10 +20,6 @@ We would like to clarify several transcription typos in **Table IV** (Per-class 
 
 These transcription errors and the corresponding text descriptions in Section IV-C have been corrected in the updated manuscript. All overall `% mIoU` scores (e.g., U3M `60.8%` vs. SegMiF `54.8%`) and the main conclusions of the paper remain completely unaffected. We apologize for any confusion caused.
 
-
-</div>
-
-</div>
 
 ## 💬 Introduction
 
