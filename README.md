@@ -2,6 +2,18 @@
 
 ## U3M: Unbiased Multiscale Modal Fusion Model for Multimodal Semantic Segmentation
 
+
+## 📢 Errata & Clarification
+
+We would like to clarify several transcription typos in **Table IV** (Per-class IoU on the FMB dataset) of our earlier arXiv manuscript (`arXiv:2405.15365`), where a few cited baseline entries did not match the original FMB benchmark paper (Liu et al., *ICCV 2023*, Table 2):
+
+- **U2Fusion**: `T-Lamp` `6.8 → 28.3`
+- **TarDAL**: `Truck` `18.3 → 18.8`, `T-Lamp` `7.8 → 29.6`, `T-Sign` `69.0 → 66.5`
+- **SegMiF**: `Truck` `18.8 → 47.3`, `T-Lamp` `6.5 → 43.1`, `T-Sign` `64.8 → 74.8`, `Building` `78.0 → 82.0`
+
+These transcription errors and the corresponding text descriptions in Section IV-C have been corrected in the updated manuscript. All overall `% mIoU` scores (e.g., U3M `60.8%` vs. SegMiF `54.8%`) and the main conclusions of the paper remain completely unaffected. We apologize for any confusion caused.
+
+
 </div>
 
 </div>
